@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio - Ds-Technology</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <style>
+        /* Estilos Neón Rojo y Negro - COPIA UNIFICADA */
+        html { height: 100%; }
+        body { 
+            min-height: 100vh;
+            display: flex; 
+            flex-direction: column;
+            background-color: #000; 
+            color: #fff; 
+        }
+        .navbar { background-color: #000 !important; border-bottom: 1px solid rgba(255, 0, 51, 0.4); box-shadow: 0 0 15px rgba(255, 0, 51, 0.4); }
+        .navbar a { color: #fff !important; transition: all 0.3s ease-in-out; text-shadow: 0 0 5px rgba(255, 0, 51, 0.4); }
+        .navbar a:hover { color: #ff0033 !important; text-shadow: 0 0 15px rgba(255, 0, 51, 0.8); }
+        footer { 
+            background-color: #000; 
+            border-top: 1px solid #ff0033; 
+            box-shadow: 0 0 20px rgba(255, 0, 51, 0.6); 
+            text-shadow: 0 0 5px rgba(255, 0, 51, 0.7); 
+            margin-top: auto;
+        }
+        footer a { color: #ff0033; text-decoration: none; transition: all 0.3s ease-in-out; }
+        footer a:hover { color: #fff; text-shadow: 0 0 10px #ff0033; }
+        .form-control { background-color: #0a0a0a !important; border: 1px solid #dc3545; color: #fff; box-shadow: 0 0 10px rgba(220, 53, 69, 0.5); transition: all 0.3s ease-in-out; }
+        .form-control:focus { background-color: #000; border-color: #ff0033; box-shadow: 0 0 15px #ff0033, 0 0 30px rgba(255, 0, 51, 0.3); color: #fff; }
+        .btn-outline-success { border-color: #ff0033 !important; color: #fff !important; box-shadow: 0 0 10px rgba(255, 0, 51, 0.5); text-shadow: 0 0 5px rgba(255, 0, 51, 0.8); transition: all 0.3s ease-in-out; }
+        .btn-outline-success:hover { background-color: #ff0033 !important; color: #000 !important; box-shadow: 0 0 20px #ff0033, 0 0 40px rgba(255, 0, 51, 0.8); }
+        .card { background-color: #0a0a0a !important; border: 1px solid rgba(255, 0, 51, 0.2); box-shadow: 0 0 10px rgba(255, 0, 51, 0.2); transition: all 0.3s ease-in-out; }
+        .card:hover { transform: translateY(-5px); border-color: #ff0033; box-shadow: 0 0 25px rgba(255, 0, 51, 0.6); }
+
+        /* Estilos de portafolio */
+        .project-card img {
+            height: 200px;
+            object-fit: cover;
+            width: 100%;
+        }
+        .project-card {
+            cursor: pointer; /* Indica que es clickeable */
+        }
+
+        /* Modal Styles */
+        .btn-close-white {
+            filter: invert(1);
+        }
+        #modalProjectImg {
+            max-height: 300px;
+            object-fit: contain;
+            width: 100%;
+            border-radius: 8px;
+            border: 2px solid #ff0033;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-sm">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">Ds-Technology</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <form class="d-flex order-sm-2" role="search">
+                    <input class="form-control me-2 bg-dark text-white border-light" type="search" placeholder="Buscar" aria-label="Search">
+                    <button class="btn btn-outline-success" type="submit">Buscar</button>
+                </form>
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 order-sm-1">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Nosotros.html">Nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Servicios.html">Servicios</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="Portafolio.html">Portafolio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav> 
+
+    <main class="flex-shrink-0">
+        <div class="container my-5">
+            <h1 class="text-center display-4 text-danger mb-5">Portafolio</h1>
+            <p class="lead text-center">Explora nuestros **casos de estudio** y proyectos destacados. Soluciones reales para clientes ambiciosos.</p>
+            
+            <div class="row mt-5">
+                
+                <div class="col-md-4 mb-4">
+                    <div 
+                        class="card project-card h-100" 
+                        data-bs-toggle="modal" 
+                        data-bs-target="#portfolioModal"
+                        data-title="E-commerce Pro"
+                        data-desc="Desarrollo de una tienda en línea de alto rendimiento. Enfocados en la velocidad de carga y un proceso de pago optimizado para reducir el abandono del carrito. Incluye un panel administrativo avanzado para gestión de inventario y pedidos."
+                        data-tags="E-commerce; React; Node.js; UX Optimization"
+                        data-img="img/calles.jpg"
+                    >
+                        <img src="img/calles.jpg" class="card-img-top" alt="E-commerce Pro">
+                        <div class="card-body">
+                            <h5 class="card-title text-danger">E-commerce Pro</h5>
+                            <p class="card-text">Tienda con integraciones y UX optimizado.</p>
+                            <span class="badge bg-danger">Ver Caso</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-4">
+                    <div 
+                        class="card project-card h-100" 
+                        data-bs-toggle="modal" 
+                        data-bs-target="#portfolioModal"
+                        data-title="ReservaApp"
+                        data-desc="Aplicación móvil y web para la gestión de reservas en múltiples establecimientos (restaurantes, consultorios, gimnasios). El sistema notifica a los usuarios y sincroniza la disponibilidad en tiempo real para evitar duplicidades."
+                        data-tags="Mobile App; Real Time; React Native; Booking System"
+                        data-img="img/turismo.jpg"
+                    >
+                        <img src="img/turismo.jpg" class="card-img-top" alt="ReservaApp">
+                        <div class="card-body">
+                            <h5 class="card-title text-danger">ReservaApp</h5>
+                            <p class="card-text">App para reservas con notificaciones y sincronización.</p>
+                            <span class="badge bg-danger">Ver Caso</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-4">
+                    <div 
+                        class="card project-card h-100" 
+                        data-bs-toggle="modal" 
+                        data-bs-target="#portfolioModal"
+                        data-title="Portal Corporativo"
+                        data-desc="Desarrollo de una solución interna robusta (Intranet) para una gran empresa. Incluye módulos de gestión de documentos, comunicación interna, directorio de empleados y herramientas de automatización de procesos empresariales clave."
+                        data-tags="Intranet; Enterprise; Security; Python"
+                        data-img="img/viaje.jpg"
+                    >
+                        <img src="img/viaje.jpg" class="card-img-top" alt="Portal Corporativo">
+                        <div class="card-body">
+                            <h5 class="card-title text-danger">Portal Corporativo</h5>
+                            <p class="card-text">Solución interna para procesos empresariales.</p>
+                            <span class="badge bg-danger">Ver Caso</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="p-4">
+        <div class="container-fluid d-flex flex-column flex-md-row justify-content-between align-items-center">
+            <p class="mb-2 mb-md-0 text-white-50">© 2025 Ds-Technology</p>
+            <div class="d-flex flex-wrap justify-content-center justify-content-md-end">
+                <a href="Contacto.html" class="text-decoration-none me-3"><i class="bi bi-person-circle"></i> Contacto</a>
+                <a href="Politica.html" class="text-decoration-none me-3"><i class="bi bi-file-earmark-lock-fill"></i> Política</a>
+                <a href="Terminos.html" class="text-decoration-none me-3"><i class="bi bi-journal-text"></i> Términos</a>
+                <a href="Blog.html" class="text-decoration-none"><i class="bi bi-chat-dots-fill"></i> Blog</a>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal fade" id="portfolioModal" tabindex="-1" aria-labelledby="portfolioModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content" style="background-color: #0a0a0a; border: 1px solid #ff0033;">
+                <div class="modal-header border-0">
+                    <h5 class="modal-title text-danger" id="portfolioModalLabel">Caso de Estudio</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="text-center mb-4">
+                        <img id="modalProjectImg" src="" alt="Imagen del Proyecto">
+                    </div>
+                    <h2 id="modalProjectTitle" class="text-center text-white mb-3"></h2>
+                    <h5 class="text-danger mt-4">Descripción:</h5>
+                    <p id="modalProjectDesc" class="mt-2 px-3"></p>
+                    <h5 class="text-danger mt-4">Tecnologías Clave:</h5>
+                    <div id="modalProjectTags" class="text-center mt-2 px-3">
+                        </div>
+                </div>
+                <div class="modal-footer border-0">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+    <script>
+        // Script para cargar el contenido del modal dinámicamente
+        const portfolioModal = document.getElementById('portfolioModal');
+        if (portfolioModal) {
+            portfolioModal.addEventListener('show.bs.modal', event => {
+                const button = event.relatedTarget;
+                
+                // Extraer la información de los atributos data-*
+                const title = button.getAttribute('data-title');
+                const description = button.getAttribute('data-desc');
+                const tags = button.getAttribute('data-tags').split(';'); // Separar los tags por punto y coma
+                const img = button.getAttribute('data-img'); // Obtiene la RUTA SINCronizada
+
+                // Referencias a los elementos dentro del modal
+                const modalTitle = portfolioModal.querySelector('.modal-title');
+                const modalProjectTitle = portfolioModal.querySelector('#modalProjectTitle');
+                const modalProjectDesc = portfolioModal.querySelector('#modalProjectDesc');
+                const modalProjectTags = portfolioModal.querySelector('#modalProjectTags');
+                const modalProjectImg = portfolioModal.querySelector('#modalProjectImg');
+
+                // Aplicar el contenido dinámico
+                modalTitle.textContent = `Caso de Estudio: ${title}`;
+                modalProjectTitle.textContent = title;
+                modalProjectDesc.textContent = description;
+                // ESTA LÍNEA ES LA CLAVE PARA CARGAR LA IMAGEN EN EL MODAL
+                modalProjectImg.src = img; 
+                modalProjectImg.alt = `Imagen de ${title}`;
+                
+                // Limpiar y generar los tags (badges)
+                modalProjectTags.innerHTML = '';
+                tags.forEach(tag => {
+                    if (tag.trim() !== "") {
+                        const span = document.createElement('span');
+                        span.className = 'badge bg-secondary me-2 mb-2';
+                        span.textContent = tag.trim();
+                        modalProjectTags.appendChild(span);
+                    }
+                });
+            });
+        }
+
+        // Script del Buscador (Mantenido)
+        document.querySelector('form[role="search"]').addEventListener('submit', function (e) {
+            e.preventDefault(); 
+            const query = this.querySelector('input').value.trim().toLowerCase();
+            const paginas = {
+                'inicio': 'index.html', 'nosotros': 'Nosotros.html', 'servicios': 'Servicios.html',
+                'portafolio': 'Portafolio.html', 'blog': 'Blog.html', 'contacto': 'Contacto.html',
+                'diseño': 'Servicios.html', 'rendimiento': 'Servicios.html', 'movil': 'Servicios.html',
+                'estrategia': 'Servicios.html', 'e-commerce': 'Portafolio.html',
+                'reservaapp': 'Portafolio.html', 'portal corporativo': 'Portafolio.html'
+            };
+            if (paginas[query]) {
+                window.location.href = paginas[query];
+            } else {
+                alert('No se encontró la página o proyecto: ' + query);
+            }
+        });
+    </script>
+</body>
+</html>

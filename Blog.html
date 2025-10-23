@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - Ds-Technology</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <style>
+        /* Estilos Neón Rojo y Negro - COPIA UNIFICADA */
+        html { height: 100%; } 
+        body { 
+            min-height: 100vh;
+            display: flex; 
+            flex-direction: column;
+            background-color: #000; 
+            color: #fff; 
+        }
+        .navbar { background-color: #000 !important; border-bottom: 1px solid rgba(255, 0, 51, 0.4); box-shadow: 0 0 15px rgba(255, 0, 51, 0.4); }
+        .navbar a { color: #fff !important; transition: all 0.3s ease-in-out; text-shadow: 0 0 5px rgba(255, 0, 51, 0.4); }
+        .navbar a:hover { color: #ff0033 !important; text-shadow: 0 0 15px rgba(255, 0, 51, 0.8); }
+        .clientes { background-color: #dc3545 !important; }
+        footer { 
+            background-color: #000; 
+            border-top: 1px solid #ff0033; 
+            box-shadow: 0 0 20px rgba(255, 0, 51, 0.6); 
+            text-shadow: 0 0 5px rgba(255, 0, 51, 0.7); 
+            margin-top: auto; 
+        }
+        footer a { color: #ff0033; text-decoration: none; transition: all 0.3s ease-in-out; }
+        footer a:hover { color: #fff; text-shadow: 0 0 10px #ff0033; }
+        .form-control { background-color: #0a0a0a !important; border: 1px solid #dc3545; color: #fff; box-shadow: 0 0 10px rgba(220, 53, 69, 0.5); transition: all 0.3s ease-in-out; }
+        .form-control:focus { background-color: #000; border-color: #ff0033; box-shadow: 0 0 15px #ff0033, 0 0 30px rgba(255, 0, 51, 0.3); color: #fff; }
+        .btn-outline-success { border-color: #ff0033 !important; color: #fff !important; box-shadow: 0 0 10px rgba(255, 0, 51, 0.5); text-shadow: 0 0 5px rgba(255, 0, 51, 0.8); transition: all 0.3s ease-in-out; }
+        .btn-outline-success:hover { background-color: #ff0033 !important; color: #000 !important; box-shadow: 0 0 20px #ff0033, 0 0 40px rgba(255, 0, 51, 0.8); }
+        .btn-success, .btn-primary { background-color: #111; border-color: #ff0033; color: #fff; box-shadow: 0 0 10px rgba(255, 0, 51, 0.4); transition: all 0.3s ease-in-out; }
+        .btn-success:hover, .btn-primary:hover { background-color: #ff0033; color: #000; box-shadow: 0 0 20px #ff0033, 0 0 40px rgba(255, 0, 51, 0.7); }
+        .card { background-color: #0a0a0a !important; border: 1px solid rgba(255, 0, 51, 0.2); box-shadow: 0 0 10px rgba(255, 0, 51, 0.2); transition: all 0.3s ease-in-out; }
+        .card:hover { transform: translateY(-5px); border-color: #ff0033; box-shadow: 0 0 25px rgba(255, 0, 51, 0.6); }
+        .dropdown-menu { border: 1px solid #ff0033; box-shadow: 0 0 15px rgba(255, 0, 51, 0.4); background-color: #0a0a0a; }
+        .dropdown-item { color: #fff !important; }
+        .dropdown-item:hover { background-color: #ff0033 !important; color: #000 !important; text-shadow: 0 0 10px #000; }
+        .icon-box {
+            text-align: center;
+            padding: 30px 20px;
+            border: 1px solid #ff0033;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            background-color: #0a0a0a;
+        }
+        .icon-box i {
+            font-size: 3rem;
+            color: #ff0033;
+            margin-bottom: 15px;
+            transition: color 0.3s ease-in-out;
+        }
+        .icon-box:hover i {
+            color: #fff;
+            text-shadow: 0 0 10px #ff0033;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-sm">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">Ds-Technology</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <form class="d-flex order-sm-2" role="search">
+                    <input class="form-control me-2 bg-dark text-white border-light" type="search" placeholder="Buscar" aria-label="Search">
+                    <button class="btn btn-outline-success" type="submit">Buscar</button>
+                </form>
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 order-sm-1">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Nosotros.html">Nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Servicios.html">Servicios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Portafolio.html">Portafolio</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="Blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav> 
+
+    <main class="flex-shrink-0">
+        <div class="container my-5">
+            <h1 class="text-center display-4 text-danger mb-5">Blog de Ds-Technology</h1>
+            <p class="lead text-center">Noticias, tendencias y análisis sobre desarrollo, diseño y estrategia digital.</p>
+            
+            <div class="row mt-5">
+                <div class="col-md-6 mb-4">
+                    <div class="card p-4">
+                        <span class="badge bg-danger mb-2">Desarrollo Web</span>
+                        <h3 class="text-danger">Tendencias de Desarrollo Web 2025: Más allá de React y Node.js</h3>
+                        <p>Un análisis profundo de las tecnologías y arquitecturas que dominarán el frontend y el backend este año, enfocadas en la velocidad y la escalabilidad.</p>
+                        <a href="blog-tendencias-2025.html" class="btn btn-primary mt-3">Leer Más</a>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 mb-4">
+                    <div class="card p-4">
+                        <span class="badge bg-danger mb-2">UX/Estrategia</span>
+                        <h3 class="text-danger">La Importancia Crítica de la UX en E-commerce</h3>
+                        <p>Aprende cómo un diseño de experiencia de usuario optimizado puede disparar tus tasas de conversión y reducir el abandono del carrito, basándonos en analíticas reales.</p>
+                        <a href="blog-ux-ecommerce.html" class="btn btn-primary mt-3">Leer Más</a>
+                    </div>
+                </div>
+
+                <div class="col-md-6 mb-4">
+                    <div class="card p-4">
+                        <span class="badge bg-danger mb-2">Rendimiento/SEO</span>
+                        <h3 class="text-danger">El Costo Oculto de una Web Lenta: Optimización y Rendimiento</h3>
+                        <p>Descubre cómo la lentitud de tu sitio web no solo frustra a tus usuarios, sino que penaliza tu SEO. Te mostramos cómo Ds-Technology garantiza tiempos de carga ultrarrápidos.</p>
+                        <a href="blog-web-lenta-costo.html" class="btn btn-primary mt-3">Leer Más</a>
+                    </div>
+                </div>
+
+                <div class="col-md-6 mb-4">
+                    <div class="card p-4">
+                        <span class="badge bg-danger mb-2">Apps Móviles/Agile</span>
+                        <h3 class="text-danger">De la Idea al Launch: El Proceso Ágil para tu App Móvil Exitosa</h3>
+                        <p>Un vistazo a nuestro proceso de desarrollo móvil, desde el wireframing inicial hasta la publicación en tiendas, asegurando calidad y cumplimiento de plazos.</p>
+                        <a href="blog-app-proceso-agil.html" class="btn btn-primary mt-3">Leer Más</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-5">
+                <a href="#" class="btn btn-outline-success">Ver Archivo de Artículos Anteriores</a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="p-4">
+        <div class="container-fluid d-flex flex-column flex-md-row justify-content-between align-items-center">
+            <p class="mb-2 mb-md-0 text-white-50">© 2025 Ds-Technology</p>
+            <div class="d-flex flex-wrap justify-content-center justify-content-md-end">
+                <a href="Contacto.html" class="text-decoration-none me-3"><i class="bi bi-person-circle"></i> Contacto</a>
+                <a href="Politica.html" class="text-decoration-none me-3"><i class="bi bi-file-earmark-lock-fill"></i> Política</a>
+                <a href="Terminos.html" class="text-decoration-none me-3"><i class="bi bi-journal-text"></i> Términos</a>
+                <a href="Blog.html" class="text-decoration-none"><i class="bi bi-chat-dots-fill"></i> Blog</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+    <script>
+        // Script del Buscador (Mantenido)
+        document.querySelector('form[role="search"]').addEventListener('submit', function (e) {
+            e.preventDefault(); 
+            const query = this.querySelector('input').value.trim().toLowerCase();
+            const paginas = {
+                'inicio': 'index.html', 'nosotros': 'Nosotros.html', 'servicios': 'Servicios.html',
+                'portafolio': 'Portafolio.html', 'blog': 'Blog.html', 'contacto': 'Contacto.html',
+                'diseño': 'Servicios.html', 'rendimiento': 'Servicios.html', 'movil': 'Servicios.html',
+                'estrategia': 'Servicios.html', 'e-commerce': 'Portafolio.html',
+                'reservaapp': 'Portafolio.html', 'portal corporativo': 'Portafolio.html'
+            };
+            if (paginas[query]) {
+                window.location.href = paginas[query];
+            } else {
+                alert('No se encontró la página o proyecto: ' + query);
+            }
+        });
+    </script>
+</body>
+</html>
