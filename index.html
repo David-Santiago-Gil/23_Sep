@@ -5,96 +5,207 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Inicio - Ds-Technology</title>
-  <link
-    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
-    rel="stylesheet"
-    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
-    crossorigin="anonymous"
-  >
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
   <style>
     /* Estilos Neón Rojo y Negro - COPIA UNIFICADA */
-    html { height: 100%; } /* Necesario para que el body tome la altura completa */
-    body { 
-        min-height: 100vh; /* Altura mínima del viewport */
-        display: flex; 
-        flex-direction: column; /* Permite que el footer se "pegue" al fondo */
-        background-color: #000; 
-        color: #fff; 
+    html {
+      height: 100%;
     }
-    .navbar { background-color: #000 !important; border-bottom: 1px solid rgba(255, 0, 51, 0.4); box-shadow: 0 0 15px rgba(255, 0, 51, 0.4); }
-    .navbar a { color: #fff !important; transition: all 0.3s ease-in-out; text-shadow: 0 0 5px rgba(255, 0, 51, 0.4); }
-    .navbar a:hover { color: #ff0033 !important; text-shadow: 0 0 15px rgba(255, 0, 51, 0.8); }
-    .clientes { background-color: #dc3545 !important; }
-    footer { 
-        background-color: #000; 
-        border-top: 1px solid #ff0033; 
-        box-shadow: 0 0 20px rgba(255, 0, 51, 0.6); 
-        text-shadow: 0 0 5px rgba(255, 0, 51, 0.7); 
-        margin-top: auto; /* Pega el footer al final, creciendo para ocupar el espacio restante */
+
+    /* Necesario para que el body tome la altura completa */
+    body {
+      min-height: 100vh;
+      /* Altura mínima del viewport */
+      display: flex;
+      flex-direction: column;
+      /* Permite que el footer se "pegue" al fondo */
+      background-color: #000;
+      color: #fff;
     }
-    footer a { color: #ff0033; text-decoration: none; transition: all 0.3s ease-in-out; }
-    footer a:hover { color: #fff; text-shadow: 0 0 10px #ff0033; }
-    .form-control { background-color: #0a0a0a !important; border: 1px solid #dc3545; color: #fff; box-shadow: 0 0 10px rgba(220, 53, 69, 0.5); transition: all 0.3s ease-in-out; }
-    .form-control:focus { background-color: #000; border-color: #ff0033; box-shadow: 0 0 15px #ff0033, 0 0 30px rgba(255, 0, 51, 0.3); color: #fff; }
-    .btn-outline-success { border-color: #ff0033 !important; color: #fff !important; box-shadow: 0 0 10px rgba(255, 0, 51, 0.5); text-shadow: 0 0 5px rgba(255, 0, 51, 0.8); transition: all 0.3s ease-in-out; }
-    .btn-outline-success:hover { background-color: #ff0033 !important; color: #000 !important; box-shadow: 0 0 20px #ff0033, 0 0 40px rgba(255, 0, 51, 0.8); }
-    .btn-success, .btn-primary { background-color: #111; border-color: #ff0033; color: #fff; box-shadow: 0 0 10px rgba(255, 0, 51, 0.4); transition: all 0.3s ease-in-out; }
-    .btn-success:hover, .btn-primary:hover { background-color: #ff0033; color: #000; box-shadow: 0 0 20px #ff0033, 0 0 40px rgba(255, 0, 51, 0.7); }
-    .card { background-color: #0a0a0a !important; border: 1px solid rgba(255, 0, 51, 0.2); box-shadow: 0 0 10px rgba(255, 0, 51, 0.2); transition: all 0.3s ease-in-out; }
-    .card:hover { transform: translateY(-5px); border-color: #ff0033; box-shadow: 0 0 25px rgba(255, 0, 51, 0.6); }
-    .dropdown-menu { border: 1px solid #ff0033; box-shadow: 0 0 15px rgba(255, 0, 51, 0.4); background-color: #0a0a0a; }
-    .dropdown-item { color: #fff !important; }
-    .dropdown-item:hover { background-color: #ff0033 !important; color: #000 !important; text-shadow: 0 0 10px #000; }
+
+    .navbar {
+      background-color: #000 !important;
+      border-bottom: 1px solid rgba(255, 0, 51, 0.4);
+      box-shadow: 0 0 15px rgba(255, 0, 51, 0.4);
+    }
+
+    .navbar a {
+      color: #fff !important;
+      transition: all 0.3s ease-in-out;
+      text-shadow: 0 0 5px rgba(255, 0, 51, 0.4);
+    }
+
+    .navbar a:hover {
+      color: #ff0033 !important;
+      text-shadow: 0 0 15px rgba(255, 0, 51, 0.8);
+    }
+
+    .clientes {
+      background-color: #dc3545 !important;
+    }
+
+    footer {
+      background-color: #000;
+      border-top: 1px solid #ff0033;
+      box-shadow: 0 0 20px rgba(255, 0, 51, 0.6);
+      text-shadow: 0 0 5px rgba(255, 0, 51, 0.7);
+      margin-top: auto;
+      /* Pega el footer al final, creciendo para ocupar el espacio restante */
+    }
+
+    footer a {
+      color: #ff0033;
+      text-decoration: none;
+      transition: all 0.3s ease-in-out;
+    }
+
+    footer a:hover {
+      color: #fff;
+      text-shadow: 0 0 10px #ff0033;
+    }
+
+    .form-control {
+      background-color: #0a0a0a !important;
+      border: 1px solid #dc3545;
+      color: #fff;
+      box-shadow: 0 0 10px rgba(220, 53, 69, 0.5);
+      transition: all 0.3s ease-in-out;
+    }
+
+    .form-control:focus {
+      background-color: #000;
+      border-color: #ff0033;
+      box-shadow: 0 0 15px #ff0033, 0 0 30px rgba(255, 0, 51, 0.3);
+      color: #fff;
+    }
+
+    .btn-outline-success {
+      border-color: #ff0033 !important;
+      color: #fff !important;
+      box-shadow: 0 0 10px rgba(255, 0, 51, 0.5);
+      text-shadow: 0 0 5px rgba(255, 0, 51, 0.8);
+      transition: all 0.3s ease-in-out;
+    }
+
+    .btn-outline-success:hover {
+      background-color: #ff0033 !important;
+      color: #000 !important;
+      box-shadow: 0 0 20px #ff0033, 0 0 40px rgba(255, 0, 51, 0.8);
+    }
+
+    .btn-success,
+    .btn-primary {
+      background-color: #111;
+      border-color: #ff0033;
+      color: #fff;
+      box-shadow: 0 0 10px rgba(255, 0, 51, 0.4);
+      transition: all 0.3s ease-in-out;
+    }
+
+    .btn-success:hover,
+    .btn-primary:hover {
+      background-color: #ff0033;
+      color: #000;
+      box-shadow: 0 0 20px #ff0033, 0 0 40px rgba(255, 0, 51, 0.7);
+    }
+
+    .card {
+      background-color: #0a0a0a !important;
+      border: 1px solid rgba(255, 0, 51, 0.2);
+      box-shadow: 0 0 10px rgba(255, 0, 51, 0.2);
+      transition: all 0.3s ease-in-out;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      border-color: #ff0033;
+      box-shadow: 0 0 25px rgba(255, 0, 51, 0.6);
+    }
+
+    .dropdown-menu {
+      border: 1px solid #ff0033;
+      box-shadow: 0 0 15px rgba(255, 0, 51, 0.4);
+      background-color: #0a0a0a;
+    }
+
+    .dropdown-item {
+      color: #fff !important;
+    }
+
+    .dropdown-item:hover {
+      background-color: #ff0033 !important;
+      color: #000 !important;
+      text-shadow: 0 0 10px #000;
+    }
+
     .icon-box {
-        text-align: center;
-        padding: 30px 20px;
-        border: 1px solid #ff0033;
-        border-radius: 8px;
-        margin-bottom: 30px;
-        background-color: #0a0a0a;
+      text-align: center;
+      padding: 30px 20px;
+      border: 1px solid #ff0033;
+      border-radius: 8px;
+      margin-bottom: 30px;
+      background-color: #0a0a0a;
     }
+
     .icon-box i {
-        font-size: 3rem;
-        color: #ff0033;
-        margin-bottom: 15px;
-        transition: color 0.3s ease-in-out;
+      font-size: 3rem;
+      color: #ff0033;
+      margin-bottom: 15px;
+      transition: color 0.3s ease-in-out;
     }
+
     .icon-box:hover i {
-        color: #fff;
-        text-shadow: 0 0 10px #ff0033;
+      color: #fff;
+      text-shadow: 0 0 10px #ff0033;
     }
+
     /* NUEVO: Estilo para imágenes circulares en Proyectos Destacados */
     .circular-img {
-        width: 200px;
-        height: 200px;
-        border-radius: 50%;
-        object-fit: cover; /* Asegura que la imagen cubra el círculo sin deformarse */
-        margin: 20px auto; /* Centrado y con margen */
-        display: block;
-        border: 3px solid #ff0033; /* Borde neón */
-        box-shadow: 0 0 10px #ff0033;
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      object-fit: cover;
+      /* Asegura que la imagen cubra el círculo sin deformarse */
+      margin: 20px auto;
+      /* Centrado y con margen */
+      display: block;
+      border: 3px solid #ff0033;
+      /* Borde neón */
+      box-shadow: 0 0 10px #ff0033;
     }
 
 
     /* Estilos Neón Rojo y Negro - COPIA UNIFICADA */
-    html { height: 100%; }
+    html {
+      height: 100%;
+    }
+
     /* ... el resto de tu CSS existente ... */
-    .dropdown-item:hover { background-color: #ff0033 !important; color: #000 !important; text-shadow: 0 0 10px #000; }
-    
+    .dropdown-item:hover {
+      background-color: #ff0033 !important;
+      color: #000 !important;
+      text-shadow: 0 0 10px #000;
+    }
+
     /* AÑADE ESTOS NUEVOS ESTILOS AQUÍ ABAJO */
     .neon-caption {
-        /* Base del efecto neón, asegurando que el contenido interno tenga neón */
-        text-shadow: 0 0 5px rgba(255, 0, 51, 0.7);
-        transition: box-shadow 0.4s ease-in-out, background-color 0.4s ease-in-out;
+      /* Base del efecto neón, asegurando que el contenido interno tenga neón */
+      text-shadow: 0 0 5px rgba(255, 0, 51, 0.7);
+      transition: box-shadow 0.4s ease-in-out, background-color 0.4s ease-in-out;
     }
 
     .neon-caption:hover {
-        /* El efecto que pides: se "ilumina" al pasar el mouse */
-        background: rgba(0, 0, 0, 0.8) !important; /* Ligeramente más opaco */
-        box-shadow: 0 0 30px rgba(255, 0, 51, 1), /* Sombra neón roja más intensa */
-                    0 0 60px rgba(255, 0, 51, 0.5); /* Halo más amplio */
-        cursor: pointer; /* Indica que es interactivo */
+      /* El efecto que pides: se "ilumina" al pasar el mouse */
+      background: rgba(0, 0, 0, 0.8) !important;
+      /* Ligeramente más opaco */
+      box-shadow: 0 0 30px rgba(255, 0, 51, 1),
+        /* Sombra neón roja más intensa */
+        0 0 60px rgba(255, 0, 51, 0.5);
+      /* Halo más amplio */
+      cursor: pointer;
+      /* Indica que es interactivo */
     }
 
     /* NUEVO: Estilo para imágenes circulares en Proyectos Destacados */
@@ -105,84 +216,78 @@
 <body>
 
   <nav class="navbar navbar-expand-sm">
-  <div class="container-fluid">
-    <a class="navbar-brand" href="index.html">Ds-Technology</a>
-    <button
-      class="navbar-toggler"
-      type="button"
-      data-bs-toggle="collapse"
-      data-bs-target="#navbarSupportedContent"
-      aria-controls="navbarSupportedContent"
-      aria-expanded="false"
-      aria-label="Toggle navigation"
-    >
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="index.html">Ds-Technology</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
         <form class="d-flex order-sm-2" role="search">
-            <input
-              class="form-control me-2 bg-dark text-white border-light"
-              type="search"
-              placeholder="Buscar"
-              aria-label="Search"
-            >
-            <button class="btn btn-outline-success" type="submit">Buscar</button>
+          <input class="form-control me-2 bg-dark text-white border-light" type="search" placeholder="Buscar"
+            aria-label="Search">
+          <button class="btn btn-outline-success" type="submit">Buscar</button>
         </form>
         <ul class="navbar-nav ms-auto mb-2 mb-lg-0 order-sm-1">
-            <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Inicio</a></li>
-            <li class="nav-item"><a class="nav-link" href="Nosotros.html">Nosotros</a></li>
-            <li class="nav-item"><a class="nav-link" href="Servicios.html">Servicios</a></li>
-            <li class="nav-item"><a class="nav-link" href="Portafolio.html">Portafolio</a></li>
-            <li class="nav-item"><a class="nav-link" href="Blog.html">Blog</a></li>
-            <li class="nav-item"><a class="nav-link" href="Contacto.html">Contacto</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="Nosotros.html">Nosotros</a></li>
+          <li class="nav-item"><a class="nav-link" href="Servicios.html">Servicios</a></li>
+          <li class="nav-item"><a class="nav-link" href="Portafolio.html">Portafolio</a></li>
+          <li class="nav-item"><a class="nav-link" href="Blog.html">Blog</a></li>
+          <li class="nav-item"><a class="nav-link" href="Contacto.html">Contacto</a></li>
         </ul>
+      </div>
     </div>
-  </div>
-</nav>
+  </nav>
 
 
   <main class="flex-shrink-0">
-  
-<div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
-      <div class="carousel-inner">
-        <div class="carousel-item active" style="max-height: 500px;">
-          <img src="img/inicio.jpg" class="d-block w-100" alt="Fondo de neblina y amanecer"> 
-                    <div class="carousel-caption d-none d-md-block neon-caption" style="background: rgba(0, 0, 0, 0.6); padding: 15px; border-radius: 10px;">
-              <h2 class="text-danger">Ds-Technology</h2>
-              <h3>Transformamos ideas en productos digitales</h3> 
-              <p>Soluciones creativas en tecnología - diseño, desarrollo y estrategia.</p>
-              <p><a href="Nosotros.html" class="btn btn-primary">Conócenos Mejor</a></p> 
-          </div>
-        </div>
-        
-        <div class="carousel-item" style="max-height: 500px;">
-          <img src="img/inicio2.jpg" class="d-block w-100" alt="Imagen de trabajo">
-                    <div class="carousel-caption d-none d-md-block neon-caption" style="background: rgba(0, 0, 0, 0.6); padding: 15px; border-radius: 10px;">
-              <h2 class="text-danger">¿Tienes un Proyecto?</h2>
-              <h3>Hablemos de tu siguiente gran idea</h3> 
-              <p>Nuestro equipo está listo para convertir tu visión en realidad.</p>
-              <p><a href="Contacto.html" class="btn btn-primary">Contáctanos</a></p> 
-          </div>
-        </div>
-        
-        <div class="carousel-item" style="max-height: 500px;">
-          <img src="img/inico3.jpg" class="d-block w-100" alt="Imagen de tecnología">
-                    <div class="carousel-caption d-none d-md-block neon-caption" style="background: rgba(0, 0, 0, 0.6); padding: 15px; border-radius: 10px;">
-              <h2 class="text-danger">Únete a la Comunidad</h2>
-              <h3>Accede a recursos exclusivos</h3> 
-              <p>Regístrate y mantente al día con las últimas novedades tech.</p>
-              <p><a href="Login-Registro.html" class="btn btn-primary">Iniciar Sesión / Registrarse</a></p> 
-          </div>
-        </div>
-      </div>
-      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
-        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-        <span class="visually-hidden">Previous</span>
-      </button>
-      <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
-        <span class="carousel-control-next-icon" aria-hidden="true"></span>
-        <span class="visually-hidden">Next</span>
-      </button>
+
+    <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+        <div class="carousel-item active" style="max-height: 500px;">
+          <img src="img/inicio.jpg" class="d-block w-100" alt="Fondo de neblina y amanecer">
+          <div class="carousel-caption d-none d-md-block neon-caption"
+            style="background: rgba(0, 0, 0, 0.6); padding: 15px; border-radius: 10px;">
+            <h2 class="text-danger">Ds-Technology</h2>
+            <h3>Transformamos ideas en productos digitales</h3>
+            <p>Soluciones creativas en tecnología - diseño, desarrollo y estrategia.</p>
+            <p><a href="Nosotros.html" class="btn btn-primary">Conócenos Mejor</a></p>
+          </div>
+        </div>
+
+        <div class="carousel-item" style="max-height: 500px;">
+          <img src="img/inicio2.jpg" class="d-block w-100" alt="Imagen de trabajo">
+          <div class="carousel-caption d-none d-md-block neon-caption"
+            style="background: rgba(0, 0, 0, 0.6); padding: 15px; border-radius: 10px;">
+            <h2 class="text-danger">¿Tienes un Proyecto?</h2>
+            <h3>Hablemos de tu siguiente gran idea</h3>
+            <p>Nuestro equipo está listo para convertir tu visión en realidad.</p>
+            <p><a href="Formulario.html" class="btn btn-primary">Formulario</a></p>
+          </div>
+        </div>
+
+        <div class="carousel-item" style="max-height: 500px;">
+          <img src="img/inico3.jpg" class="d-block w-100" alt="Imagen de tecnología">
+          <div class="carousel-caption d-none d-md-block neon-caption"
+            style="background: rgba(0, 0, 0, 0.6); padding: 15px; border-radius: 10px;">
+            <h2 class="text-danger">Únete a la Comunidad</h2>
+            <h3>Accede a recursos exclusivos</h3>
+            <p>Regístrate y mantente al día con las últimas novedades tech.</p>
+            <p><a href="Login-Registro.html" class="btn btn-primary">Iniciar Sesión / Registrarse</a></p>
+          </div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying"
+        data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying"
+        data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
     </div>
 
 
@@ -190,49 +295,51 @@
       <h2 class="text-center">DISEÑO CON PROPÓSITO</h2>
       <div class="row">
         <div class="col-12 col-lg-6 p-5">
-          <p>Construimos experiencias que conectan con usuarios y generan valor real. Nos enfocamos en un proceso iterativo y centrado en el usuario.</p>
+          <p>Construimos experiencias que conectan con usuarios y generan valor real. Nos enfocamos en un proceso
+            iterativo y centrado en el usuario.</p>
           <ul class="list-unstyled">
-            <li><i class="bi bi-check-circle-fill text-danger"></i> Investigación y prototipado</li> 
+            <li><i class="bi bi-check-circle-fill text-danger"></i> Investigación y prototipado</li>
             <li><i class="bi bi-check-circle-fill text-danger"></i> Interfaces accesibles y limpias</li>
             <li><i class="bi bi-check-circle-fill text-danger"></i> Optimización para conversión</li>
           </ul>
         </div>
         <div class="col-12 col-lg-6 p-5">
-          <p>Nuestro proceso de diseño se integra completamente con el desarrollo para asegurar que la visión se mantenga intacta desde el concepto hasta el lanzamiento. Priorizamos la usabilidad y la estética.</p>
+          <p>Nuestro proceso de diseño se integra completamente con el desarrollo para asegurar que la visión se
+            mantenga intacta desde el concepto hasta el lanzamiento. Priorizamos la usabilidad y la estética.</p>
           <div class="text-center"><a href="Blog.html" class="btn btn-success btn-lg">Ver Blog</a></div>
         </div>
       </div>
     </div>
-    
+
     <hr class="mt-5 border-danger opacity-25">
-    
+
     <div class="container mt-5">
       <h2 class="text-center mb-5">NUESTROS SERVICIOS CLAVE</h2>
       <div class="row justify-content-center">
         <div class="col-12 col-md-4 mb-4">
           <div class="card border-0 icon-box">
-              <i class="bi bi-speedometer"></i>
-              <h5 class="card-title">Rendimiento</h5>
-              <p class="card-text">Aplicaciones rápidas y eficientes.</p>
-              <a href="Servicios.html" class="btn btn-primary"> Saber Más </a>
+            <i class="bi bi-speedometer"></i>
+            <h5 class="card-title">Rendimiento</h5>
+            <p class="card-text">Aplicaciones rápidas y eficientes.</p>
+            <a href="Servicios.html" class="btn btn-primary"> Saber Más </a>
           </div>
         </div>
 
         <div class="col-12 col-md-4 mb-4">
           <div class="card border-0 icon-box">
-              <i class="bi bi-phone"></i>
-              <h5 class="card-title">Móvil</h5>
-              <p class="card-text">Experiencias nativas y adaptativas.</p>
-              <a href="Servicios.html" class="btn btn-primary"> Saber Más </a>
+            <i class="bi bi-phone"></i>
+            <h5 class="card-title">Móvil</h5>
+            <p class="card-text">Experiencias nativas y adaptativas.</p>
+            <a href="Servicios.html" class="btn btn-primary"> Saber Más </a>
           </div>
         </div>
 
         <div class="col-12 col-md-4 mb-4">
           <div class="card border-0 icon-box">
-              <i class="bi bi-graph-up"></i>
-              <h5 class="card-title">Estrategia</h5>
-              <p class="card-text">Decisiones guiadas por datos.</p>
-              <a href="Servicios.html" class="btn btn-primary"> Saber Más </a>
+            <i class="bi bi-graph-up"></i>
+            <h5 class="card-title">Estrategia</h5>
+            <p class="card-text">Decisiones guiadas por datos.</p>
+            <a href="Servicios.html" class="btn btn-primary"> Saber Más </a>
           </div>
         </div>
       </div>
@@ -250,8 +357,10 @@
           <div class="col-md-7">
             <div class="card-body">
               <h5 class="card-title display-6 text-danger">E-commerce Pro</h5>
-              <p class="card-text">Tienda online de alto rendimiento con UX optimizada y un panel administrativo completo para la gestión de productos y pedidos.</p>
-              <div class="text-center"><a href="Portafolio.html" class="btn btn-success btn-lg">Ver Caso de Estudio</a></div>
+              <p class="card-text">Tienda online de alto rendimiento con UX optimizada y un panel administrativo
+                completo para la gestión de productos y pedidos.</p>
+              <div class="text-center"><a href="Portafolio.html" class="btn btn-success btn-lg">Ver Caso de Estudio</a>
+              </div>
             </div>
           </div>
         </div>
@@ -264,8 +373,10 @@
           <div class="col-md-7 order-md-1 order-2">
             <div class="card-body">
               <h5 class="card-title display-6 text-danger">ReservaApp</h5>
-              <p class="card-text">Sistema de reservas avanzado para múltiples negocios, con notificaciones y sincronización de disponibilidad en tiempo real.</p>
-              <div class="text-center"><a href="Portafolio.html" class="btn btn-success btn-lg">Ver Caso de Estudio</a></div>
+              <p class="card-text">Sistema de reservas avanzado para múltiples negocios, con notificaciones y
+                sincronización de disponibilidad en tiempo real.</p>
+              <div class="text-center"><a href="Portafolio.html" class="btn btn-success btn-lg">Ver Caso de Estudio</a>
+              </div>
             </div>
           </div>
           <div class="col-md-5 order-md-2 order-1 text-center">
@@ -274,46 +385,46 @@
         </div>
       </div>
     </div>
-  
+
   </main>
 
   <footer class="p-4">
     <div class="container-fluid d-flex flex-column flex-md-row justify-content-between align-items-center">
-        <p class="mb-2 mb-md-0 text-white-50">© 2025 Ds-Technology</p>
-        <div class="d-flex flex-wrap justify-content-center justify-content-md-end">
-            <a href="Contacto.html" class="text-decoration-none me-3"><i class="bi bi-person-circle"></i> Contacto</a>
-            <a href="Politica.html" class="text-decoration-none me-3"><i class="bi bi-file-earmark-lock-fill"></i> Política</a>
-            <a href="Terminos.html" class="text-decoration-none me-3"><i class="bi bi-journal-text"></i> Términos</a>
-            <a href="Blog.html" class="text-decoration-none"><i class="bi bi-chat-dots-fill"></i> Blog</a>
-        </div>
+      <p class="mb-2 mb-md-0 text-white-50">© 2025 Ds-Technology</p>
+      <div class="d-flex flex-wrap justify-content-center justify-content-md-end">
+        <a href="Contacto.html" class="text-decoration-none me-3"><i class="bi bi-person-circle"></i> Contacto</a>
+        <a href="Politica.html" class="text-decoration-none me-3"><i class="bi bi-file-earmark-lock-fill"></i>
+          Política</a>
+        <a href="Terminos.html" class="text-decoration-none me-3"><i class="bi bi-journal-text"></i> Términos</a>
+        <a href="Blog.html" class="text-decoration-none"><i class="bi bi-chat-dots-fill"></i> Blog</a>
+      </div>
     </div>
   </footer>
 
- <script
-    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
     integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
-    crossorigin="anonymous"
-  ></script> 
+    crossorigin="anonymous"></script>
 
   <script>
-  // Script del Buscador (Mantenido)
-  document.querySelector('form[role="search"]').addEventListener('submit', function (e) {
-    e.preventDefault(); 
-    const query = this.querySelector('input').value.trim().toLowerCase();
-    const paginas = {
-      'inicio': 'index.html', 'nosotros': 'Nosotros.html', 'servicios': 'Servicios.html',
-      'portafolio': 'Portafolio.html', 'blog': 'Blog.html', 'contacto': 'Contacto.html',
-      'diseño': 'Servicios.html', 'rendimiento': 'Servicios.html', 'movil': 'Servicios.html',
-      'estrategia': 'Servicios.html', 'e-commerce': 'Portafolio.html',
-      'reservaapp': 'Portafolio.html', 'portal corporativo': 'Portafolio.html'
-    };
-    if (paginas[query]) {
-      window.location.href = paginas[query];
-    } else {
-      alert('No se encontró la página o proyecto: ' + query);
-    }
-  });
-</script>
+    // Script del Buscador (Mantenido)
+    document.querySelector('form[role="search"]').addEventListener('submit', function (e) {
+      e.preventDefault();
+      const query = this.querySelector('input').value.trim().toLowerCase();
+      const paginas = {
+        'inicio': 'index.html', 'nosotros': 'Nosotros.html', 'servicios': 'Servicios.html',
+        'portafolio': 'Portafolio.html', 'blog': 'Blog.html', 'contacto': 'Contacto.html',
+        'diseño': 'Servicios.html', 'rendimiento': 'Servicios.html', 'movil': 'Servicios.html',
+        'estrategia': 'Servicios.html', 'e-commerce': 'Portafolio.html',
+        'reservaapp': 'Portafolio.html', 'portal corporativo': 'Portafolio.html', 'formulario': 'Formulario.html',
+        'login': 'Login-Registro.html', 'registro': 'Login-Registro.html'
+      };
+      if (paginas[query]) {
+        window.location.href = paginas[query];
+      } else {
+        alert('No se encontró la página o proyecto: ' + query);
+      }
+    });
+  </script>
 
 </body>
 
